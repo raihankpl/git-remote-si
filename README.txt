@@ -11,3 +11,18 @@ praktikum Git Remote dan GitHub.
 Tujuan:
 Memahami penggunaan Git untuk mengelola
 repository lokal dan repository remote.
+
+PRAKTIKUM GIT REMOTE DAN GITHUB
+
+Perubahan pertama:
+saya telah berhasil menghubungkan repository lokal 
+dengan GitHub.
+
+Repository:
+git-lokal-si
+
+Remote:
+git-remote-si
+
+Status:
+Push pertama berhasil dilakukan
